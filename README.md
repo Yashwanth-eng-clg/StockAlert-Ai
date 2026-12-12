@@ -1,0 +1,2 @@
+# StockAlert-Ai
+mini project
